@@ -1,0 +1,205 @@
+.register-page {
+    background: #fff;
+    padding: 60px 0 80px;
+}
+
+.register-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 40px;
+}
+
+.register-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    text-align: right;
+    padding-right: 60px;
+}
+
+.register-left h1 {
+    font-size: 48px;
+    font-weight: 800;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.register-left .underline {
+    width: 40px;
+    height: 2px;
+    background: #111;
+}
+
+.register-right {
+    flex: 1;
+}
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.register-form input[type="text"],
+.register-form input[type="email"],
+.register-form input[type="password"],
+.register-form input[type="date"] {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background: #eee;
+    font-size: 15px;
+    border-radius: 2px;
+}
+
+.register-form input:focus {
+    outline: 1px solid #d9534f;
+    background: #fff;
+}
+
+.gender {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    font-size: 15px;
+    color: #333;
+}
+
+.gender input[type="radio"] {
+    accent-color: #de2b2b;
+    margin-right: 6px;
+}
+
+.terms {
+    font-size: 12px;
+    color: #666;
+    margin: 6px 0 10px;
+}
+
+.terms a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.btn-register {
+    background: #de2b2b;
+    border: none;
+    color: #fff;
+    font-weight: 700;
+    padding: 14px 0;
+    font-size: 15px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn-register:hover {
+    opacity: 0.9;
+}
+
+.back-home {
+    display: inline-block;
+    margin-top: 14px;
+    color: #111;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.back-home:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 992px) {
+    .register-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .register-left {
+        align-items: center;
+        padding: 0;
+    }
+
+    .register-left h1 {
+        font-size: 38px;
+    }
+}
+
+.register-form input,
+.register-form select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: none;
+    outline: none;
+    background: #eeeeee;
+    border-radius: 4px;
+    font-size: 15px;
+    color: #333;
+}
+
+.register-form input::placeholder {
+    color: #7a7a7a;
+}
+
+.register-form input[type="date"] {
+    color: #333;
+}
+
+.register-form input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: grayscale(1);
+    cursor: pointer;
+}
+
+/* 1 hàng 2 ô */
+.register-page .row-2 {
+    display: flex;
+    gap: 12px;
+}
+
+.register-page .row-2 input,
+.register-page .row-2 select {
+    flex: 1;
+}
+
+/* 1 hàng 3 ô */
+.register-page .row-3 {
+    display: flex;
+    gap: 12px;
+}
+
+.register-page .row-3 select {
+    flex: 1;
+}
+
+/* Style input/select chung (theo screenshot) */
+.register-form input,
+.register-form select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    background: #eee;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    color: #333;
+}
+
+.register-page .register-form input::placeholder {
+    color: #7a7a7a;
+}
+
+.register-page .gender {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.register-page .gender label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}

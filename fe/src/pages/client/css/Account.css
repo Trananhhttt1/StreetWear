@@ -1,0 +1,256 @@
+.account-page {
+    background: #fff;
+    padding-bottom: 60px;
+    font-family: "Arial", sans-serif;
+    color: #222;
+}
+
+/* ----- Tiêu đề ----- */
+.account-title {
+    text-align: center;
+    margin: 40px 0 50px 0;
+}
+
+.account-title h1 {
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+}
+
+.account-title .underline {
+    width: 50px;
+    height: 2px;
+    background: #000;
+    margin: 0 auto;
+}
+
+/* ----- Layout chính ----- */
+.account-layout {
+    display: flex;
+    gap: 60px;
+}
+
+.account-sidebar {
+    width: 25%;
+}
+
+.account-sidebar h3 {
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.account-sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.account-sidebar ul li {
+    font-size: 14px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    color: #000;
+    transition: color 0.2s;
+}
+
+.account-content {
+    flex: 1;
+}
+
+/* ----- Thông tin tài khoản ----- */
+.account-content h3 {
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.account-info-box {
+    border-top: 1px solid #e6e6e6;
+    padding-top: 15px;
+    margin-bottom: 25px;
+}
+
+.account-info-box p {
+    margin: 0 0 5px 0;
+    font-size: 14px;
+}
+
+.account-info-box .name {
+    font-weight: 600;
+}
+
+.account-info-box .link {
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.account-info-box .link:hover {
+    text-decoration: underline;
+}
+
+/* ----- Đơn hàng ----- */
+.order-section {
+    border-top: 1px solid #e6e6e6;
+    padding-top: 20px;
+}
+
+.order-section table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.order-section th,
+.order-section td {
+    border: 1px solid #e6e6e6;
+    padding: 10px;
+    text-align: left;
+}
+
+.order-section th {
+    background: #fafafa;
+    font-weight: 600;
+}
+
+.order-section td a.btn-more {
+    display: inline-block;
+    color: #fff;
+    background: #000;
+    text-decoration: none;
+    padding: 6px 12px;
+    font-size: 13px;
+    border-radius: 3px;
+    transition: background 0.2s;
+}
+
+
+.no-order {
+    border: 1px solid #e6e6e6;
+    padding: 15px;
+    font-size: 14px;
+    background: #fafafa;
+    border-radius: 3px;
+    margin-top: 10px;
+}
+
+/* ===================== Responsive ===================== */
+
+/* Tablet (dưới 992px) */
+@media (max-width: 992px) {
+    .account-layout {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .account-sidebar {
+        width: 100%;
+        border-bottom: 1px solid #e6e6e6;
+        padding-bottom: 10px;
+    }
+
+    .account-sidebar ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .account-sidebar ul li {
+        margin-bottom: 0;
+        font-size: 15px;
+    }
+
+    .account-content {
+        width: 100%;
+    }
+
+    .account-title h1 {
+        font-size: 24px;
+    }
+}
+
+/* Mobile (dưới 600px) */
+@media (max-width: 600px) {
+    .account-title {
+        margin: 30px 0 40px;
+    }
+
+    .account-title h1 {
+        font-size: 22px;
+    }
+
+    .account-layout {
+        gap: 20px;
+    }
+
+    .account-sidebar h3 {
+        display: none;
+    }
+
+    .account-sidebar ul {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .account-sidebar ul li {
+        font-size: 13px;
+    }
+
+    .account-content h3 {
+        font-size: 13px;
+    }
+
+    .order-section table,
+    .order-section thead,
+    .order-section tbody,
+    .order-section th,
+    .order-section td,
+    .order-section tr {
+        display: block;
+        width: 100%;
+    }
+
+    .order-section thead {
+        display: none;
+    }
+
+    .order-section tr {
+        border: 1px solid #e6e6e6;
+        margin-bottom: 10px;
+        border-radius: 4px;
+        overflow: hidden;
+    }
+
+    .order-section td {
+        border: none;
+        padding: 8px 12px;
+        display: flex;
+        justify-content: space-between;
+        font-size: 13px;
+    }
+
+    .order-section td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: #333;
+    }
+
+    .order-section td a.btn-more {
+        font-size: 12px;
+        padding: 5px 10px;
+    }
+
+    .account-info-box p {
+        font-size: 13px;
+    }
+
+    .no-order {
+        font-size: 13px;
+        padding: 12px;
+    }
+}

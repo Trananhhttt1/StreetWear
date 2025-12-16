@@ -1,0 +1,194 @@
+/* Footer.css */
+/* Typography tuned to screenshot */
+:root {
+    --text: #111;
+    --sub: #333;
+    --muted: #666;
+    --line: #e9e9e9;
+    --accent: #de2b2b;
+}
+
+/* System stack close to the site look */
+.h2t-footer {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #fff;
+    color: var(--text);
+    border-top: 1px solid var(--line);
+}
+
+.h2t-footer__inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 24% 14% 14% 20% 20%; /* 5 cột thật, cân tỷ lệ ảnh */
+    column-gap: 30px;
+    padding-top: 30px;
+}
+
+/* Column blocks */
+.col .title-sm {
+    font-weight: bold;
+    font-size: 15px;
+    /* matches small bold headings in screenshot */
+    line-height: 1.35;
+    margin: 2px 0 14px;
+    color: var(--text);
+}
+
+.col .up {
+    text-transform: uppercase;
+    letter-spacing: .2px;
+}
+
+.title-lg {
+    font-weight: bold;
+    font-size: 18px;
+    /* “Thời trang nam H2T” size */
+    line-height: 1.25;
+    margin: 0 0 16px;
+}
+
+.col-about .desc {
+    margin: 0 0 14px;
+    font-size: 15px;
+    /* body copy under title */
+    line-height: 1.7;
+    color: var(--sub);
+}
+
+.moitruong {
+    height: 46px;
+    /* badge size as in screenshot */
+    display: block;
+}
+
+/* Lists */
+.links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.links li {
+    margin: 0 0 10px;
+}
+
+.links a {
+    text-decoration: none;
+    font-size: 15px;
+    /* uppercase feel from screenshot */
+    color: var(--text);
+}
+
+.links a:hover {
+    text-decoration: underline
+}
+
+/* Phones */
+.col-phone .phone-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 4px 0 16px;
+}
+
+.phone-ic {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--accent);
+    position: relative;
+    flex: 0 0 22px;
+}
+
+.phone-ic::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: 10px;
+    height: 10px;
+    mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='white' d='M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.36 11.36 0 003.56.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h2.5a1 1 0 011 1 11.36 11.36 0 00.57 3.56 1 1 0 01-.24 1.02l-2.2 2.2z'/></svg>") center/contain no-repeat;
+    background: #fff;
+}
+
+.phone {
+    font-size: 18px;
+    /* large phone number weight */
+    line-height: 1.1;
+    margin: 0 0 3px;
+}
+
+.note {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* Socials */
+.social-block {
+    margin-top: 18px;
+}
+
+.social-title {
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+    margin: 6px 0 10px;
+}
+
+.socials {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.socials a {
+    color: var(--text);
+    font-size: 26px;
+    /* icon size in screenshot */
+    line-height: 1;
+}
+
+.socials a:hover {
+    color: #444
+}
+
+/* Bottom bar */
+.h2t-footer__bottom {
+    border-top: 1px solid var(--line);
+    margin-top: 26px;
+}
+
+.bottom-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 14px 16px 18px;
+    text-align: center;
+    font-size: 14px;
+    /* copyright size */
+    color: #444;
+}
+
+/* Responsive alignment close to original breakpoints */
+@media (max-width: 1024px) {
+    .h2t-footer__inner {
+        grid-template-columns: 1fr 1fr;
+        row-gap: 28px;
+    }
+
+    .col-about {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 640px) {
+    .h2t-footer__inner {
+        grid-template-columns: 1fr;
+    }
+
+    .col-about {
+        grid-column: auto
+    }
+}

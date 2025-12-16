@@ -1,0 +1,136 @@
+/*==============================
+   DANH SÁCH ĐỊA CHỈ
+==============================*/
+
+.address-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.address-item {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    padding: 18px 22px;
+    border-radius: 10px;
+    transition: 0.15s ease;
+}
+
+.address-item:hover {
+    border-color: #b5b5b5;
+}
+
+.address-item p {
+    margin: 2px 0;
+    font-size: 15px;
+    color: #333;
+}
+
+.badge-default {
+    display: inline-block;
+    padding: 4px 10px;
+    background: #000000;
+    color: white;
+    border-radius: 5px;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.address-actions {
+    margin-top: 12px;
+    display: flex;
+    gap: 10px;
+    justify-content: end;
+}
+
+.btn-set-default {
+    background: #000000;
+    color: #fff;
+}
+
+.btn-set-default:hover {
+    background: #000000;
+}
+
+.btn-delete {
+    background: white;
+    text-decoration: underline;
+    font-weight: 500;
+    border: 1px solid black;
+    justify-content: end;
+}
+/*==============================
+   FORM THÊM ĐỊA CHỈ
+==============================*/
+
+.add-address-container {
+    margin-top: 10px;
+}
+
+.btn-add-address {
+    padding: 5px;
+    background: black;
+    color: white;
+    border-radius: 6px;
+    font-weight: 400;
+    cursor: pointer;
+    border: none;
+}
+
+.address-form {
+    margin-top: 20px;
+    padding: 22px;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+    animation: fadeIn 0.2s ease-out;
+}
+
+.address-form h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.address-form select,
+.address-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 14px;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    background: #f6f6f6;
+    font-size: 14px;
+    transition: 0.15s;
+}
+
+.address-form select:focus,
+.address-form input:focus {
+    border-color: #000000;
+    background: #fff;
+}
+
+.address-form input::placeholder {
+    color: #777;
+}
+
+.btn-save {
+    width: 100%;
+    padding: 5px;
+    background: #000000;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+/*==============================
+   ANIMATION
+==============================*/
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+}
